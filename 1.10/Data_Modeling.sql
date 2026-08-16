@@ -1,5 +1,7 @@
 SELECT 
     job_id,
+    ben,
+    bin,
     job_title_short,
     salary_year_avg,
     company_id_bin,

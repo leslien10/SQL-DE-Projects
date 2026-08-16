@@ -2,7 +2,8 @@ SELECT
     job_id,
     job_title_short,
     salary_year_avg,
-    company_id
+    company_id_bin,
+    ben
 FROM
     job_postings_fact
 LIMIT 10;

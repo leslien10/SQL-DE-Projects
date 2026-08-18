@@ -1,0 +1,58 @@
+SELECT UNNEST([1, 1, 1, 2])
+UNION ALL
+SELECT UNNEST([1, 1, 3]);
+
+SELECT UNNEST([1, 1, 1, 2])
+INTERSECT
+SELECT UNNEST([1, 1, 3]);
+
+SELECT UNNEST([1, 1, 1, 2])
+INTERSECT ALL
+SELECT UNNEST([1, 1, 3]);
+
+SELECT UNNEST([1, 1, 1, 2])
+EXCEPT
+SELECT UNNEST([1, 1, 3]);
+
+-- FINAL 
+CREATE TEMP TABLE  job_2023 AS 
+SELECT * EXCLUDE (job_id, job_posted_date)
+FROM job_postings_fact
+WHERE EXTRACT(YEAR FROM job_posted_date) = 2023;
+
+CREATE TEMP TABLE  job_2024 AS 
+SELECT * EXCLUDE (job_id, job_posted_date)
+FROM job_postings_fact
+WHERE EXTRACT(YEAR FROM job_posted_date) = 2024;
+
+
+SELECT 
+    'jobs_2023' AS table_name,
+    COUNT(*) AS record_count
+FROM 
+    job_2023
+UNION
+SELECT 
+    'jobs_2024' AS table_name,
+    COUNT(*)
+FROM 
+    job_2024;
+
+SELECT * FROM job_2023
+UNION
+SELECT * FROM job_2024;
+
+SELECT * FROM job_2023
+UNION ALL
+SELECT * FROM job_2024;
+
+SELECT COUNT(*) FROM job_2023;
+SELECT COUNT(*) FROM job_2024;
+
+SELECT * FROM job_2023
+EXCEPT
+SELECT * FROM job_2024;
+
+SELECT * FROM job_2024
+EXCEPT
+SELECT * FROM job_2023;

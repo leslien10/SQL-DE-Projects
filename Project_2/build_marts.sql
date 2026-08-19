@@ -26,3 +26,4 @@
 -- git switch develop/project-2
 -- git merge feature/skills-mart
 -- git branch -d feature/skills-mart
+-- duckdb md:dw_marts -c ".read build_marts.sql"  

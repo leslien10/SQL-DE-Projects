@@ -14,3 +14,15 @@
 
 -- Step 4: Mart - Create Skills Demand Mart
 .read 04_create_skills_mart.sql
+
+-- Step 5: Mart - Create Priority Roles Mart
+.read 05_create_priority_mart.sql
+
+-- Step 6: Mart - Update priority roles mart
+.read 06_update_priority_mart.sql
+
+-- git add .
+-- git commit -m "build skills demand mart"
+-- git switch develop/project-2
+-- git merge feature/skills-mart
+-- git branch -d feature/skills-mart

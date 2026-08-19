@@ -9,5 +9,8 @@
 -- Step 2: DW - Insert data into tables
 .read 02_load_schema_dw.sql
 
--- Step 3: Mart - Creat Flat Mart
+-- Step 3: Mart - Create Flat Mart
 .read 03_create_flat_mart.sql
+
+-- Step 4: Mart - Create Skills Demand Mart
+.read 04_create_skills_mart.sql

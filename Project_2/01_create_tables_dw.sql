@@ -11,7 +11,7 @@ CREATE TABLE company_dim (
 
 CREATE TABLE skill_dim (
     skill_id    INTEGER PRIMARY KEY,
-    skill       VARCHAR,
+    skills       VARCHAR,
     type        VARCHAR
 );
 
@@ -42,6 +42,8 @@ CREATE TABLE skill_job_dim (
     FOREIGN KEY (skill_id) REFERENCES skill_dim(skill_id),
     FOREIGN KEY (job_id) REFERENCES job_postings_fact(job_id)
 );
+
+SELECT '=== CREATING TABLES ===' AS info;
 
 SELECT table_name
 FROM   information_schema.tables

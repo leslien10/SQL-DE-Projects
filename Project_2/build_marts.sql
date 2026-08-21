@@ -21,6 +21,9 @@
 -- Step 6: Mart - Update priority roles mart
 .read 06_update_priority_mart.sql
 
+-- Step 07: Company Mart
+.read 07_create_company_mart.sql
+
 -- git add .
 -- git commit -m "build skills demand mart"
 -- git switch develop/project-2

@@ -1,0 +1,3 @@
+*.duckdb
+*.duckdb.tmp/
+dw_marts.duckdb.tmp/
